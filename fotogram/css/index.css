@@ -1,0 +1,237 @@
+html,
+body {
+    scroll-behavior: smooth;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    color: white;
+    background: #041921;
+    font-family: 'Railway', sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+.content {
+    flex: 1 0 auto;
+}
+
+header {
+    background-color: #07242E;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 80px;
+    padding-right: 80px;
+    height: 112px;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+.logo {
+    width: 250px;
+}
+
+h1 {
+    color: #fff;
+    font-size: 36px;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 0;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    padding: 50px 80px 50px 80px;
+    flex: 1;
+}
+
+.foto-album {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.foto-album img {
+    width: 250px;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 10px;
+    border: rgb(200, 255, 0) 2px solid;
+}
+
+.foto-album img:hover {
+    transform: scale(1.20);
+    transition: transform 0.5s ease;
+    cursor: pointer;
+    border: rgb(252, 0, 0) 2px solid;
+}
+
+
+.backdrop {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100vw;
+    height: 100vh;
+    background: rgba(0, 0, 0, 0.6);
+    z-index: 999;
+}
+
+.overlay {
+    position: fixed;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background-color: #07242E;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border-radius: 25px;
+    max-width: 100vw;
+    max-height: 100vh;
+    height: auto;
+    box-sizing: border-box;
+    z-index: 1000;
+    border-radius: 25px;
+    padding: 75px;
+}
+
+.overlay-title {
+    position: absolute;
+    top: 15px;
+    left: 20px;
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    background: rgba(0, 0, 0, 0.4);
+    padding: 4px 12px;
+    border-radius: 8px;
+    z-index: 1000;
+}
+
+.overlay .img img,
+.overlay img {
+    max-width: 35vw;
+    max-height: 70vh;
+    width: auto;
+    height: auto;
+    display: block;
+    box-shadow: 0px 12px 24px rgba(0, 0, 0, 1);
+}
+
+.foto-album-item {
+    margin: 0px;
+}
+
+.overlay-text {
+    color: white;
+    display: flex;
+}
+
+.overlay-text p {
+    font-size: 16px;
+    margin: 0;
+    transform: translateY(100%);
+}
+
+.close-btn,
+.prev-btn,
+.next-btn {
+    color: white;
+    position: absolute;
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+    font-size: 18px;
+}
+
+.close-btn {
+    top: 15px;
+    right: 20px;
+}
+
+.prev-btn {
+    left: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #07242E;
+    border-radius: 50%;
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.next-btn {
+    right: 25px;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #07242E;
+    border-radius: 50%;
+    background-color: white;
+    width: 30px;
+    height: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.img-number {
+    color: white;
+    font-size: 16px;
+    margin: 0;
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 5px 10px;
+    border-radius: 5px;
+}
+
+
+footer {
+    flex-shrink: 0;
+    background-color: #07242E;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-left: 80px;
+    padding-right: 80px;
+    height: 112px;
+
+}
+
+.footer-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.footer-logo {
+    width: 150px;
+}
+
+footer {
+    color: #bababa;
+    font-size: 16px;
+    margin: 0;
+    flex-direction: column;
+}
+
+footer p a{
+    color: white;
+}
+
+footer p a:hover {
+    text-shadow: 0 0 12px rgba(255, 0, 0, 0.7);
+}

@@ -1,0 +1,90 @@
+<html lang="en">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="icon" type="image/png" href="assets/favicon.png">
+        <title>Fotogram</title>
+        <link rel="stylesheet" href="./css/index.css">
+        <link rel="shortcut icon" href="./img/favicon.png" type="image/x-icon">
+    </head>
+
+    <body>
+        <div class="content">
+            <header>
+                <img src="./img/Fotogram_Logo.svg" alt="Fotogram_Logo"
+                    class="logo">
+            </header>
+
+            <section class="main-content">
+                <h1>Your personal photo album</h1>
+                <div class="foto-album">
+                    <div class="foto-album-item">
+                        <img src="./img/aqua-man.jpg" alt="Foto 1"
+                            onclick="openOverlay(0)">
+                    </div>
+                    <div class="foto-album-item">
+                        <img src="./img/batman.jpg" alt="Foto 2"
+                            onclick="openOverlay(1)">
+                    </div>
+                    <div class="foto-album-item">
+                        <img src="./img/black-panther.jpg" alt="Foto 3"
+                            onclick="openOverlay(2)">
+                    </div>
+                    <div class="foto-album-item">
+                        <img src="./img/captain-america.jpg" alt="Foto 4"
+                            onclick="openOverlay(3)">
+                    </div>
+                    <div class="foto-album-item">
+                        <img src="./img/captain-marvel.jpg" alt="Foto 5"
+                            onclick="openOverlay(4)">
+                    </div>
+                    <div class="foto-album-item">
+                        <img src="./img/hulk.jpg" alt="Foto 6"
+                            onclick="openOverlay(5)">
+                    </div>
+                    <div class="foto-album-item">
+                        <img src="./img/iron-man.jpg" alt="Foto 7"
+                            onclick="openOverlay(6)">
+                    </div>
+                    <div class="foto-album-item">
+                        <img src="./img/justive-league.jpg" alt="Foto 8"
+                            onclick="openOverlay(7)">
+                    </div>
+                    <div class="foto-album-item">
+                        <img src="./img/spider-man.jpg" alt="Foto 9"
+                            onclick="openOverlay(8)">
+                    </div>
+                </div>
+
+                <div id="backdrop" class="backdrop" style="display: none;"
+                    onclick="closeOverlay()"></div>
+                <div id="overlay" class="overlay" style="display: none;"
+                    onclick="event.stopPropagation()">
+                    <span id="overlay-title" class="overlay-title"></span>
+                    <button class="close-btn"
+                        onclick="closeOverlay()">&#x2715;</button>
+                    <button class="prev-btn"
+                        onclick="prevImage()">&#9664;</button>
+                    <div class="img"><img id="overlay-image"
+                            src="./img/placeholder.jpg"
+                            alt="Overlay Image"></div>
+                    <button class="next-btn"
+                        onclick="nextImage()">&#9654;</button>
+                    <div class="overlay-text">
+                        <p class="img-number" id="img-number"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <footer>
+            <img class="footer-logo" src="./img/Fotogram_Logo.svg"
+                alt="Fotogram-Logo">
+            <p>by <a style="color: white;"
+                    href="https://www.youtube.com/@Aslan67GS" target="_blank"
+                    rel="noopener noreferrer">Abdullah</a></p>
+        </footer>
+        <script src="./js/script.js"></script>
+    </body>
+
+</html>
